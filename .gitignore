@@ -1,0 +1,11 @@
+# FFmpeg
+ffmpeg-n9.1-latest-win64-gpl-9.1/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables
+.env
